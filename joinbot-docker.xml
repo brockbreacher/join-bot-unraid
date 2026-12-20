@@ -15,7 +15,7 @@ https://github.com/brockbreacher/Join-Bot</Overview>
   <Category>Tools: Other:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://brbr.xyz/wp-content/uploads/2021/03/BrockDoorIcon-1.png</Icon>
+  <Icon>https://raw.githubusercontent.com/brockbreacher/join-bot-unraid/main/images/joinbot-docker-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
