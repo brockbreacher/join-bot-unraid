@@ -36,7 +36,7 @@ Command:&#xD;
   <Category>Tools: Other:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://cardboards.net/wp-content/uploads/2025/06/BrockDoorIcon-4-2.png</Icon>
+  <Icon>https://raw.githubusercontent.com/brockbreacher/join-bot-unraid/main/images/acceptbot-docker-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
